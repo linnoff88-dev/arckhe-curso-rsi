@@ -1,0 +1,1 @@
+PASS: PT/EN/ES, 18 lessons and 54 cards each, local assets/links, separate progress, full translation caches, unchanged engine logic, approved knowledge worksheets.
