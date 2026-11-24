@@ -2,7 +2,7 @@
 from pathlib import Path
 from bs4 import BeautifulSoup
 B=Path(__file__).resolve().parent.parent
-origin='https://inematds.github.io/curso-rsi/'
+origin='https://linnoff88-dev.github.io/
 for lang in ('pt','en','es'):
     folder=B if lang=='pt' else B/lang
     for name in ('curso.html','landing.html'):
@@ -17,9 +17,9 @@ for lang in ('pt','en','es'):
         if lang!='pt':
             for a in soup.select('a[href]'):
                 if a['href']=='docs/pesquisa.md':
-                    a['href']='../docs/pesquisa.md';a.string={'en':'Read the research and editorial decisions (Portuguese)','es':'Leer la investigación y las decisiones editoriales (portugués)'}[lang]
-                if a['href']=='https://inematds.github.io/loop-r/guia/':a['href']+=lang+'/'
-                if a['href'] in ('https://inema.club','https://inema.club/'):a['href']='https://inema.club/'+lang+'/'
+                    a['href']='../docs/pesquisa.md';a.string={'en':'Read the research and editorial decisions (Portuguese)','es':'Leer la investigaciÃ³n y las decisiones editoriales (portuguÃ©s)'}[lang]
+                if a['href']=='https://linnoff88-dev.github.io/
+                if a['href'] in ('https://ARCKHÉ AI','https://ARCKHÉ AI/'):a['href']='https://ARCKHÉ AI/'+lang+'/'
             # The official tool translates description but leaves social metadata in PT.
             for key,selector in [('og:title','title'),('og:description','meta[name="description"]')]:
                 target=soup.find('meta',property=key)
@@ -29,7 +29,7 @@ for lang in ('pt','en','es'):
         if name=='landing.html':
             research=soup.select_one('a[href$="docs/pesquisa.md"]')
             if research and not soup.select_one('a[href="materiais/conhecimento-aprovado.txt"]'):
-                research.parent.append(' · ')
+                research.parent.append(' Â· ')
                 link=soup.new_tag('a',href='materiais/conhecimento-aprovado.txt')
                 link['download']=''
                 link.string={'pt':'Baixar ficha de conhecimento aprovado','en':'Download the approved knowledge worksheet','es':'Descargar la ficha de conocimiento aprobado'}[lang]

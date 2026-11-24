@@ -1,4 +1,4 @@
-"""Verify bilingual structure, resources, review cards and translation coverage."""
+﻿"""Verify bilingual structure, resources, review cards and translation coverage."""
 from pathlib import Path
 from bs4 import BeautifulSoup
 from urllib.parse import urlsplit,unquote
@@ -17,7 +17,7 @@ for locale in ('pt','en','es'):
   p=d/name;s=BeautifulSoup(p.read_text(),'html.parser')
   assert s.html['lang']==('pt-BR' if locale=='pt' else locale)
   assert {x['hreflang'] for x in s.select('link[rel="alternate"]')}=={'pt-BR','en','es'}
-  assert s.select_one('link[rel="canonical"]')['href'].startswith('https://inematds.github.io/curso-rsi/'+(locale+'/' if locale!='pt' else ''))
+  assert s.select_one('link[rel="canonical"]')['href'].startswith('https://linnoff88-dev.github.io/ if locale!='pt' else ''))
   for t in s.select('[href],[src]'):
    url=urlsplit(t.get('href',t.get('src','')))
    if url.scheme or url.netloc or not url.path:continue

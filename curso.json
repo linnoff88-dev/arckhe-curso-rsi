@@ -1,19 +1,19 @@
 {
   "id": "curso-rsi-v62",
-  "titulo": "RSI v6.2 — Entenda e aplique ciclos de melhoria em IA",
+  "titulo": "RSI v6.2 â€” Entenda e aplique ciclos de melhoria em IA",
   "titulo_html": "Como uma IA pode <em>ajudar a melhorar outra?</em>",
   "curso_curto": "RSI v6.2",
-  "kicker": "RSI v6.2 · 6 módulos · 18 aulas",
-  "lead": "Entenda o autoaperfeiçoamento recursivo, examine estudos reais e monte um ciclo supervisionado de melhoria. Leitura curta, exemplos visíveis e uma prática por aula.",
+  "kicker": "RSI v6.2 Â· 6 mÃ³dulos Â· 18 aulas",
+  "lead": "Entenda o autoaperfeiÃ§oamento recursivo, examine estudos reais e monte um ciclo supervisionado de melhoria. Leitura curta, exemplos visÃ­veis e uma prÃ¡tica por aula.",
   "imagem_trilha": "assets/img/trilha.webp",
-  "alt_trilha": "Gestora e educador comparam documentos e resultados de uma experiência de melhoria numa mesa de trabalho.",
-  "rodape": "RSI v6.2 · INEMA.CLUB · <a href=\"landing.html\">sobre o curso</a>",
+  "alt_trilha": "Gestora e educador comparam documentos e resultados de uma experiÃªncia de melhoria numa mesa de trabalho.",
+  "rodape": "RSI v6.2 Â· ARCKHÉ AI Â· <a href=\"landing.html\">sobre o curso</a>",
   "landing": "landing.html",
   "glossario": true,
   "modulos": [
     {
-      "titulo": "Módulo 1 · Fundamentos: reconhecer o que mudou",
-      "resumo": "Distinguir RSI, revisão de respostas e alegações sem evidência.",
+      "titulo": "MÃ³dulo 1 Â· Fundamentos: reconhecer o que mudou",
+      "resumo": "Distinguir RSI, revisÃ£o de respostas e alegaÃ§Ãµes sem evidÃªncia.",
       "aulas": [
         1,
         2,
@@ -21,8 +21,8 @@
       ]
     },
     {
-      "titulo": "Módulo 2 · Funcionamento: desenhar um ciclo",
-      "resumo": "Objetivos, papéis, avaliação, memória e adoção de melhorias.",
+      "titulo": "MÃ³dulo 2 Â· Funcionamento: desenhar um ciclo",
+      "resumo": "Objetivos, papÃ©is, avaliaÃ§Ã£o, memÃ³ria e adoÃ§Ã£o de melhorias.",
       "aulas": [
         4,
         5,
@@ -30,8 +30,8 @@
       ]
     },
     {
-      "titulo": "Módulo 3 · Pesquisa: ler os casos reais",
-      "resumo": "AlphaEvolve, DGM e as peças da pesquisa automatizada.",
+      "titulo": "MÃ³dulo 3 Â· Pesquisa: ler os casos reais",
+      "resumo": "AlphaEvolve, DGM e as peÃ§as da pesquisa automatizada.",
       "aulas": [
         7,
         8,
@@ -39,8 +39,8 @@
       ]
     },
     {
-      "titulo": "Módulo 4 · Avaliação: conferir antes de confiar",
-      "resumo": "Casos reservados, manipulação de medidas e dados gerados.",
+      "titulo": "MÃ³dulo 4 Â· AvaliaÃ§Ã£o: conferir antes de confiar",
+      "resumo": "Casos reservados, manipulaÃ§Ã£o de medidas e dados gerados.",
       "aulas": [
         10,
         11,
@@ -48,8 +48,8 @@
       ]
     },
     {
-      "titulo": "Módulo 5 · Aplicações: usar no trabalho",
-      "resumo": "Atendimento, educação e síntese de documentos com referências.",
+      "titulo": "MÃ³dulo 5 Â· AplicaÃ§Ãµes: usar no trabalho",
+      "resumo": "Atendimento, educaÃ§Ã£o e sÃ­ntese de documentos com referÃªncias.",
       "aulas": [
         13,
         14,
@@ -57,8 +57,8 @@
       ]
     },
     {
-      "titulo": "Módulo 6 · Projeto final: decidir com evidências",
-      "resumo": "Escolher implementação, planejar um piloto e relatar seus limites.",
+      "titulo": "MÃ³dulo 6 Â· Projeto final: decidir com evidÃªncias",
+      "resumo": "Escolher implementaÃ§Ã£o, planejar um piloto e relatar seus limites.",
       "aulas": [
         16,
         17,
