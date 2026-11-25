@@ -17,9 +17,9 @@ for lang in ('pt','en','es'):
         if lang!='pt':
             for a in soup.select('a[href]'):
                 if a['href']=='docs/pesquisa.md':
-                    a['href']='../docs/pesquisa.md';a.string={'en':'Read the research and editorial decisions (Portuguese)','es':'Leer la investigaciÃ³n y las decisiones editoriales (portuguÃ©s)'}[lang]
+                    a['href']='../docs/pesquisa.md';a.string={'en':'Read the research and editorial decisions (Portuguese)','es':'Leer la investigación y las decisiones editoriales (portugués)'}[lang]
                 if a['href']=='https://linnoff88-dev.github.io/
-                if a['href'] in ('https://ARCKHÉ AI','https://ARCKHÉ AI/'):a['href']='https://ARCKHÉ AI/'+lang+'/'
+                if a['href'] in ('https://ARCKH� AI','https://ARCKH� AI/'):a['href']='https://ARCKH� AI/'+lang+'/'
             # The official tool translates description but leaves social metadata in PT.
             for key,selector in [('og:title','title'),('og:description','meta[name="description"]')]:
                 target=soup.find('meta',property=key)
@@ -29,7 +29,7 @@ for lang in ('pt','en','es'):
         if name=='landing.html':
             research=soup.select_one('a[href$="docs/pesquisa.md"]')
             if research and not soup.select_one('a[href="materiais/conhecimento-aprovado.txt"]'):
-                research.parent.append(' Â· ')
+                research.parent.append(' · ')
                 link=soup.new_tag('a',href='materiais/conhecimento-aprovado.txt')
                 link['download']=''
                 link.string={'pt':'Baixar ficha de conhecimento aprovado','en':'Download the approved knowledge worksheet','es':'Descargar la ficha de conocimiento aprobado'}[lang]

@@ -108,15 +108,15 @@ components:
 
 **Creative North Star: "Leitura e prática em papel"**
 
-Sistema existente do formato solicitado v6.2, extraído de landing.html, curso.html e assets/aula.css. O motor oficial preservado inclui melhorias compatíveis da família v6, como módulos recolhíveis. Esta documentação registra a interface existente.
+Sistema existente do formato solicitado v6.2, extraído de landing.html, curso.html e assets/aula.css. O motor oficial preservado inclui melhorias compatíveis da família v6, como módulos recolhíveis. Esta documentaçêo registra a interface existente.
 
 Papel quente, títulos Newsreader e interface Inter organizam uma leitura calma em coluna única. Cenas FLUX.2 Klein mostram situações de trabalho junto do texto; práticas e evidências recebem destaque.
 
-A expressão descreve o contrato existente, sem propor outra identidade.
+A expressêo descreve o contrato existente, sem propor outra identidade.
 
 **Key Characteristics:**
 
-- Papel padrão; escuro e sépia como preferências.
+- Papel padrêo; escuro e sépia como preferências.
 - Títulos serifados e corpo sem serifa.
 - Uma coluna de leitura com prática próxima.
 
@@ -124,11 +124,11 @@ A expressão descreve o contrato existente, sem propor outra identidade.
 
 ### Primary
 
-Verde em `accent` para ações, progresso, numeração e acertos; `accent-soft` para promessa e definição. No escuro, o verde fica claro. Os tokens sem prefixo representam papel; `escuro-` e `sepia-` documentam variantes dos mesmos nomes CSS.
+Verde em `accent` para ações, progresso, numeraçêo e acertos; `accent-soft` para promessa e definiçêo. No escuro, o verde fica claro. Os tokens sem prefixo representam papel; `escuro-` e `sepia-` documentam variantes dos mesmos nomes CSS.
 
 ### Secondary
 
-`warm` destaca atenção e orientação. `bad` indica erro; versões suaves preservam a leitura. São funções semânticas, não decoração.
+`warm` destaca atençêo e orientaçêo. `bad` indica erro; versões suaves preservam a leitura. Sêo funções semânticas, nêo decoraçêo.
 
 ### Neutral
 
@@ -136,7 +136,7 @@ Verde em `accent` para ações, progresso, numeração e acertos; `accent-soft` 
 
 ## Typography
 
-Newsreader com Georgia de reserva nos títulos; Inter no corpo e controles; JetBrains Mono em pedidos e código. A trilha usa título entre 36 e 60px, linha 1.05; aulas entre 32 e 48px, linha 1.08. Etapas variam de 26 a 32px, linha 1.15. Corpo padrão de 18px com tamanho ajustável; legendas de 15px e metadados de 14px. A folha tem exceções menores no selo PRO (12px) e sinal de glossário (13px); o comentário de intenção de legibilidade não equivale a auditoria concluída.
+Newsreader com Georgia de reserva nos títulos; Inter no corpo e controles; JetBrains Mono em pedidos e código. A trilha usa título entre 36 e 60px, linha 1.05; aulas entre 32 e 48px, linha 1.08. Etapas variam de 26 a 32px, linha 1.15. Corpo padrêo de 18px com tamanho ajustável; legendas de 15px e metadados de 14px. A folha tem exceções menores no selo PRO (12px) e sinal de glossário (13px); o comentário de intençêo de legibilidade nêo equivale a auditoria concluída.
 
 ## Layout
 
@@ -150,21 +150,21 @@ Diferenças de superfície, bordas finas e sombra discreta dependente do tema. A
 
 ## Shapes
 
-Superfícies com cantos de 14px, campos e opções com 12px, prática com 18px. Botões em pílula, numeração circular. Promessas e avisos usam borda lateral e cantos direitos arredondados.
+Superfícies com cantos de 14px, campos e opções com 12px, prática com 18px. Botões em pílula, numeraçêo circular. Promessas e avisos usam borda lateral e cantos direitos arredondados.
 
 ## Components
 
 - **Ações:** principal verde, texto contrastante, altura mínima de 48px; secundário com superfície de painel e texto verde. Sem hover próprio no CSS desses dois; foco global de 3px, afastamento de 2px.
-- **Navegação:** barra sticky com controles; botões de 40px com borda verde no hover. Painel lateral de até 420px.
-- **Cartão de aula:** miniatura, número, título serifado, duração e progresso; hover realça borda.
+- **Navegaçêo:** barra sticky com controles; botões de 40px com borda verde no hover. Painel lateral de até 420px.
+- **Cartêo de aula:** miniatura, número, título serifado, duraçêo e progresso; hover realça borda.
 - **Promessa e resumo:** superfície verde suave e síntese numerada antes das etapas.
 - **Prática:** borda verde de 2px, objetivo, pedido copiável e checklist.
-- **Quiz:** opções de ao menos 48px, estados correto/incorreto com símbolos e explicação.
-- **Anotações:** textarea de superfície neutra e cantos de 12px na reflexão e edição de cartões.
-- **Glossário:** definição inline; complementos e fontes em details.
-- **Módulos:** details nativo com +/−, resumo e duração, aulas reveladas ao expandir.
+- **Quiz:** opções de ao menos 48px, estados correto/incorreto com símbolos e explicaçêo.
+- **Anotações:** textarea de superfície neutra e cantos de 12px na reflexêo e ediçêo de cartões.
+- **Glossário:** definiçêo inline; complementos e fontes em details.
+- **Módulos:** details nativo com +/−, resumo e duraçêo, aulas reveladas ao expandir.
 
-Movimento de interface: bordas e sobreposição em 0.2s, painel em 0.25s, progresso em 0.4s. A preferência reduced-motion desativa animações, transições e rolagem suave. Snippets do sidecar demonstram apresentação, sem substituir o motor.
+Movimento de interface: bordas e sobreposiçêo em 0.2s, painel em 0.25s, progresso em 0.4s. A preferência reduced-motion desativa animações, transições e rolagem suave. Snippets do sidecar demonstram apresentaçêo, sem substituir o motor.
 
 ## Do's and Don'ts
 
@@ -172,12 +172,12 @@ Movimento de interface: bordas e sobreposição em 0.2s, painel em 0.25s, progre
 
 - Preservar o motor oficial e seus tokens nos três temas.
 - Usar cenas de trabalho com texto alternativo e explicações em HTML.
-- Manter foco visível e respeitar redução de movimento.
+- Manter foco visível e respeitar reduçêo de movimento.
 - Reservar monoespaçada para pedidos e código.
 
 ### Don’t
 
-- Não substituir o tema papel por nova identidade.
-- Não transformar aulas em painel de múltiplas colunas.
-- Não embutir texto essencial nas imagens.
-- Não apresentar cenas ilustrativas como evidência de RSI autônoma.
+- Nêo substituir o tema papel por nova identidade.
+- Nêo transformar aulas em painel de múltiplas colunas.
+- Nêo embutir texto essencial nas imagens.
+- Nêo apresentar cenas ilustrativas como evidência de RSI autônoma.
