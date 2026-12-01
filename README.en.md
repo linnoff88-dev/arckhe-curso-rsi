@@ -5,7 +5,7 @@ A free course in Portuguese, English and Spanish: 18 lessons, six modules, 54 re
 - [Study in English](https://linnoff88-dev.github.io/arckhe-curso-rsi/
 - [Estudiar en espaê±ol](https://linnoff88-dev.github.io/arckhe-curso-rsi/
 - [Estudar em português](https://linnoff88-dev.github.io/arckhe-curso-rsi/
-- [RSI topic area](https://eventos.ARCKHÉ.pro/rsi/en/)
+- [RSI topic area](https://eventos.ARCKHÉ AI/rsi/en/)
 - [English practice materials](en/materiais/)
 
 The course applies LOOP-R to record approved knowledge and reuse it without requesting the same approval again within its authorized scope. Approval records include evidence, validity, suspension and revocation.
