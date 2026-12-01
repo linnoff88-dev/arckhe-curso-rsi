@@ -112,7 +112,7 @@ Os percentuais didêÂ¡ticos, os personagens e as polêÂ­ticas de exemplo
 
 ## 9. LOOP-R e conhecimento aprovado ê¢â¬â atualizaêÂ§êÂ£o de 25/09/2026
 
-A pedido do usuêÂ¡rio, o curso passou a aplicar explicitamente o projeto [LOOP-R](https://linnoff88-dev.github.io/ Foram consultados o README, a visêÂ£o de produto, a crêÂ­tica de viabilidade e as instruêÂ§êÂµes do runner no repositêÂ³rio local. NêÂ£o executamos seus agentes nem reproduzimos o exemplo de negêÂ³cio.
+A pedido do usuêÂ¡rio, o curso passou a aplicar explicitamente o projeto [LOOP-R](https://linnoff88-dev.github.io/arckhe-curso-rsi/ Foram consultados o README, a visêÂ£o de produto, a crêÂ­tica de viabilidade e as instruêÂ§êÂµes do runner no repositêÂ³rio local. NêÂ£o executamos seus agentes nem reproduzimos o exemplo de negêÂ³cio.
 
 A adoêÂ§êÂ£o de uma candidata êÂ© diferente de reutilizar uma versêÂ£o jêÂ¡ aprovada. No fluxo com revisêÂ£o humana, avaliaêÂ§êÂ£o favorêÂ¡vel e decisêÂ£o registrada permitem a promoêÂ§êÂ£o. A versêÂ£o vigente passa a orientar usos futuros dentro da autorizaêÂ§êÂ£o. Repetir a mesma tarefa nêÂ£o exige repetir a mesma aprovaêÂ§êÂ£o. Nova candidata, ampliaêÂ§êÂ£o de escopo, mudanêÂ§a relevante de referêÂªncia ou falha exigem tratamento prêÂ³prio.
 

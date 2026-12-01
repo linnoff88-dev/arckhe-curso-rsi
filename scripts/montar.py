@@ -67,7 +67,7 @@ lp=lp.replace('18 aulas de ~15 minutos êÂ· sem instalar nada êÂ· funci
 lp=lp.replace('<h2>As aulas</h2>','<h2>Seis mêÂ³dulos, uma prêÂ¡tica por aula</h2>')
 lp=lp.replace('<div class="aulas">\n<!--AULAS-->','<div>\n<!--AULAS-->')
 lp=lp.replace('comeêÂ§ar pela aula 1 ê¢â â','abrir a trilha ê¢â â')
-lp=lp.replace('</head>','<link rel="canonical" href="https://linnoff88-dev.github.io/ property="og:image" content="https://linnoff88-dev.github.io/
+lp=lp.replace('</head>','<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-curso-rsi/ property="og:image" content="https://linnoff88-dev.github.io/arckhe-curso-rsi/
 lp=lp.replace('</main>','''<section class="l-sec"><h2>Pesquisa com fonte e contexto</h2><p>AlphaEvolve, Darwin GêÂ¶del Machine, AI Scientist, DSec e estudos de avaliaêÂ§êÂ£o. Fontes originais junto de cada aula, consultadas em 25/09/2026.</p><p>Marina e êÂcaro sêÂ£o personagens fictêÂ­cios. As telas ilustram comparaêÂ§êÂµes; nêÂ£o apresentam resultados medidos de ferramentas.</p><p>As prêÂ¡ticas ensinam melhoria supervisionada. NêÂ£o prometem criar uma IA autêÂ´noma nem treinar um novo modelo.</p><p><a href="docs/pesquisa.md">Ler a pesquisa e as decisêÂµes editoriais</a> êÂ· <a href="materiais/ficha-experimento.txt" download>Baixar ficha de experimento</a> êÂ· <a href="materiais/casos-atendimento.csv" download>Baixar casos de treino</a> êÂ· <a href="materiais/conhecimento-aprovado.txt" download>Baixar ficha de conhecimento aprovado</a></p></section></main>''')
 if (B/'context/portal.json').exists():
  meta=json.loads((B/'context/portal.json').read_text())

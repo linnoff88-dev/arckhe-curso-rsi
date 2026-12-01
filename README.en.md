@@ -2,9 +2,9 @@
 
 A free course in Portuguese, English and Spanish: 18 lessons, six modules, 54 review cards, a glossary and a supervised final project.
 
-- [Study in English](https://linnoff88-dev.github.io/
-- [Estudiar en espaê±ol](https://linnoff88-dev.github.io/
-- [Estudar em português](https://linnoff88-dev.github.io/
+- [Study in English](https://linnoff88-dev.github.io/arckhe-curso-rsi/
+- [Estudiar en espaê±ol](https://linnoff88-dev.github.io/arckhe-curso-rsi/
+- [Estudar em português](https://linnoff88-dev.github.io/arckhe-curso-rsi/
 - [RSI topic area](https://eventos.ARCKHÉ.pro/rsi/en/)
 - [English practice materials](en/materiais/)
 

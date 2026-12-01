@@ -360,7 +360,7 @@ CALMAS={
 
 
 # AplicaêÂ§êÂ£o do LOOP-R e aprovaêÂ§êÂ£o persistente ê¢â¬â orientaêÂ§êÂ£o do usuêÂ¡rio, 25/09/2026.
-FONTES['loopguia']=('LOOP-R ê¢â¬â guia do mêÂ©todo ARCKHê', 'https://linnoff88-dev.github.io/
+FONTES['loopguia']=('LOOP-R ê¢â¬â guia do mêÂ©todo ARCKHê', 'https://linnoff88-dev.github.io/arckhe-curso-rsi/
 FONTES['loopcritica']=('LOOP-R ê¢â¬â limites e viabilidade', 'https://github.com/linnoff88-dev/loop-r/blob/main/docs/06-critica-e-viabilidade.md')
 AULAS[3]['definicao']='AdaptaêÂ§êÂ£o didêÂ¡tica do mêÂ©todo LOOP-R: executar, medir, criticar, propor, testar, validar, promover e repetir.'
 AULAS[3]['steps'][2]=('Promover cria uma referêÂªncia para os prêÂ³ximos usos',

@@ -2,8 +2,8 @@
 
 Curso abierto y gratuito en PT/EN/ES: 18 lecciones, seis mêÂ³dulos, 54 tarjetas de repaso, glosario y proyecto final.
 
-- [Estudiar en espaêÂ±ol](https://linnoff88-dev.github.io/
-- [PortuguêÂªs](https://linnoff88-dev.github.io/ êÂ· [English](https://linnoff88-dev.github.io/
+- [Estudiar en espaêÂ±ol](https://linnoff88-dev.github.io/arckhe-curso-rsi/
+- [PortuguêÂªs](https://linnoff88-dev.github.io/arckhe-curso-rsi/ êÂ· [English](https://linnoff88-dev.github.io/arckhe-curso-rsi/
 - [Materiales de prêÂ¡ctica](es/materiais/)
 
 Aplica LOOP-R para registrar conocimiento aprobado y reutilizarlo sin pedir de nuevo la misma aprobaciêÂ³n dentro del alcance autorizado. Incluye vigencia, suspensiêÂ³n y revocaciêÂ³n. Aprobar requiere considerar quêÂ© errores podrêÂ­an repetirse en usos futuros.
