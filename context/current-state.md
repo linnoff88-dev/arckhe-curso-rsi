@@ -6,4 +6,4 @@ Auditoria:18/18 com10/10 e motor26/26 em cada idioma. RevisêÂ£o simulada ES
 
 Fonte: scripts/conteudo.py. Ordem de manutenêÂ§êÂ£o: scripts/montar.py ê¢â â tradutor oficial en es ê¢â â scripts/finalizar-idiomas.py ê¢â â scripts/verificar-idiomas.py. Cache editorial i18n/en.json e es.json. Montagem salva unidades-pt.json antes dos seletores.
 
-Destino:linnoff88-dev/curso-rsi, Pages main raiz. Portal curso289, traduêÂ§êÂµes EN/ES. êÂrea eventos.ARCKHê.pro/rsi/ com Copiloto, Dream-RSI e Alerta IA2028. PublicaêÂ§êÂ£o sempre via git, sem consultar Vercel.
+Destino:linnoff88-dev/curso-rsi, Pages main raiz. Portal curso289, traduêÂ§êÂµes EN/ES. êÂrea eventos.ARCKHÉ.pro/rsi/ com Copiloto, Dream-RSI e Alerta IA2028. PublicaêÂ§êÂ£o sempre via git, sem consultar Vercel.
