@@ -1,185 +1,91 @@
-<!DOCTYPE html>
-
-<!-- LANDING formato-curso v6 — usa assets/aula.css (mesmos tokens, tema papel).
-     A lista de aulas entre os marcadores AULAS é preenchida pelo montar-curso.py. Troque os [ ]. -->
-<html data-theme="papel" lang="pt-BR">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>RSI v6.2 — Entenda e aplique ciclos de melhoria em IA · ARCKHÉ AI</title>
-<meta content="Entenda RSI, leia casos reais e monte um ciclo supervisionado de melhoria com avaliação e limites. Curso aberto e gratuito." name="description"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="assets/aula.css" rel="stylesheet"/>
-<style>
-  .l-hero{padding:32px 0 8px}
-  .l-hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(38px,7vw,64px);line-height:1.04;letter-spacing:-.02em;margin:0 0 16px;max-width:16ch}
-  .l-hero h1 em{font-style:italic;color:var(--accent)}
-  .l-hero .lead{font-size:clamp(18px,2.3vw,22px);color:var(--ink-soft);max-width:36rem;margin:0 0 22px}
-  .l-sub{color:var(--muted);font-size:15px;margin:12px 0 0}
-  .l-sec{padding:28px 0}
-  .l-sec h2{font-family:var(--serif);font-weight:500;font-size:clamp(26px,4vw,34px);margin:0 0 14px}
-  .res{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
-  .res div{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px;font-size:17px}
-  .res b{display:block;margin-bottom:4px}
-  .pq{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  .pq div{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px}
-  .pq h3{font-size:16px;margin:0 0 8px;color:var(--accent)} .pq .nao h3{color:var(--muted)}
-  .pq ul{margin:0;padding-left:20px;font-size:16px}
-  @media(max-width:640px){.pq{grid-template-columns:1fr}}
-</style>
-<link href="https://linnoff88-dev.github.io/arckhe-curso-rsi/" rel="canonical"/>
-<meta content="https://linnoff88-dev.github.io/arckhe-curso-rsi/ property="og:image"/>
-<link data-nome="Português" href="landing.html" hreflang="pt-BR" rel="alternate"/><link data-nome="English" href="en/landing.html" hreflang="en" rel="alternate"/><link data-nome="Español" href="es/landing.html" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
-<body>
-<header class="bar"><div class="bar-inner">
-<span class="brand"><a class="mark" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">ARCKHÉ AI</a><a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">PRO</a><span class="course">RSI v6.2</span></span>
-<a class="btn landing-cta" href="curso.html#trilha">entrar no curso</a><nav aria-label="Idioma" class="langs"><a aria-current="true" href="landing.html">PT</a><a href="en/landing.html">EN</a><a href="es/landing.html">ES</a></nav>
-</div></header>
-<main class="wrap">
-<section class="l-hero">
-<p class="kicker">Autoaperfeiçoamento recursivo · RSI v6.2</p>
-<h1>Entenda a IA que <em>ajuda a melhorar a IA.</em></h1>
-<p class="lead">Dos conceitos ao seu primeiro ciclo supervisionado. Compare evidências, reconheça limites e teste melhorias em atendimento, educação e documentos.</p>
-<a class="big" href="curso.html#trilha">começar agora →</a>
-<p class="l-sub">18 aulas · 6 módulos · cerca de 232 minutos · gratuito · celular e computador</p>
-<figure class="cena" style="margin-top:24px"><img alt="Gestora e educador comparam documentos e resultados de uma experiência de melhoria numa mesa de trabalho." height="720" src="assets/img/trilha.webp" width="1280"/></figure>
-</section>
-<section class="l-sec">
-<h2>O que você sai fazendo</h2>
-<div class="res">
-<div><b>Entender o mecanismo</b>Distinguir revisão de respostas, melhoria do sistema e recursão.</div>
-<div><b>Julgar as evidências</b>Examinar casos reais e organizar uma comparação verificável.</div>
-<div><b>Fazer um piloto</b>Registrar critérios, resultados, custos e decisão.</div>
-</div>
-</section>
-<section class="l-sec">
-<h2>Para quem é</h2>
-<div class="pq">
-<div class="sim"><h3>É para você se</h3><ul><li>Você atua em gestão ou educação e quer avaliar e melhorar rotinas com IA.</li><li>Tem pouco tempo e nenhuma base técnica.</li><li>Prefere aprender fazendo.</li></ul></div>
-<div class="nao"><h3>Não é para você se</h3><ul><li>Já domina o assunto e busca algo técnico.</li><li>Quer videoaula tradicional.</li></ul></div>
-</div>
-</section>
-<section class="l-sec">
-<h2>Seis módulos, uma prática por aula</h2>
-<div>
-<!--AULAS-->
-<div class="mods-lp" id="modulos">
-<details class="mod-lp" id="modulo-1">
-<summary><h3 class="mod-t">Módulo 1 · Fundamentos: reconhecer o que mudou</h3><div class="mod-r">Distinguir RSI, revisão de respostas e alegações sem evidência.</div><div class="mod-m">3 aulas · 39 min</div></summary>
-<div class="aulas">
-<a class="au" data-aula="1" href="curso.html#aula-1">
-<img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-1.webp" width="96"/>
-<div><span class="n">Aula 1</span><h3>RSI: quando melhorar também melhora o próximo ciclo</h3><p class="meta">13 min</p></div>
-</a>
-<a class="au" data-aula="2" href="curso.html#aula-2">
-<img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-2.webp" width="96"/>
-<div><span class="n">Aula 2</span><h3>Resposta, memória e treinamento mudam coisas diferentes</h3><p class="meta">13 min</p></div>
-</a>
-<a class="au" data-aula="3" href="curso.html#aula-3">
-<img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-3.webp" width="96"/>
-<div><span class="n">Aula 3</span><h3>Leia uma notícia sem transformar previsão em fato</h3><p class="meta">13 min</p></div>
-</a>
-</div>
-</details>
-<details class="mod-lp" id="modulo-2">
-<summary><h3 class="mod-t">Módulo 2 · Funcionamento: desenhar um ciclo</h3><div class="mod-r">Objetivos, papéis, avaliação, memória e adoção de melhorias.</div><div class="mod-m">3 aulas · 39 min</div></summary>
-<div class="aulas">
-<a class="au" data-aula="4" href="curso.html#aula-4">
-<img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-4.webp" width="96"/>
-<div><span class="n">Aula 4</span><h3>Desenhe o ciclo antes de automatizar</h3><p class="meta">13 min</p></div>
-</a>
-<a class="au" data-aula="5" href="curso.html#aula-5">
-<img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-5.webp" width="96"/>
-<div><span class="n">Aula 5</span><h3>Separe quem propõe, quem mede e quem aprova</h3><p class="meta">13 min</p></div>
-</a>
-<a class="au" data-aula="6" href="curso.html#aula-6">
-<img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-6.webp" width="96"/>
-<div><span class="n">Aula 6</span><h3>Transforme a aprovação em conhecimento reutilizável</h3><p class="meta">13 min</p></div>
-</a>
-</div>
-</details>
-<details class="mod-lp" id="modulo-3">
-<summary><h3 class="mod-t">Módulo 3 · Pesquisa: ler os casos reais</h3><div class="mod-r">AlphaEvolve, DGM e as peças da pesquisa automatizada.</div><div class="mod-m">3 aulas · 39 min</div></summary>
-<div class="aulas">
-<a class="au" data-aula="7" href="curso.html#aula-7">
-<img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-7.webp" width="96"/>
-<div><span class="n">Aula 7</span><h3>AlphaEvolve: um ganho numa peça tem um alcance definido</h3><p class="meta">13 min</p></div>
-</a>
-<a class="au" data-aula="8" href="curso.html#aula-8">
-<img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-8.webp" width="96"/>
-<div><span class="n">Aula 8</span><h3>Darwin Gödel Machine: comparar uma família de agentes</h3><p class="meta">13 min</p></div>
-</a>
-<a class="au" data-aula="9" href="curso.html#aula-9">
-<img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-9.webp" width="96"/>
-<div><span class="n">Aula 9</span><h3>Pesquisa automatizada depende de infraestrutura e julgamento</h3><p class="meta">13 min</p></div>
-</a>
-</div>
-</details>
-<details class="mod-lp" id="modulo-4">
-<summary><h3 class="mod-t">Módulo 4 · Avaliação: conferir antes de confiar</h3><div class="mod-r">Casos reservados, manipulação de medidas e dados gerados.</div><div class="mod-m">3 aulas · 39 min</div></summary>
-<div class="aulas">
-<a class="au" data-aula="10" href="curso.html#aula-10">
-<img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-10.webp" width="96"/>
-<div><span class="n">Aula 10</span><h3>Prepare uma avaliação que a candidata ainda não viu</h3><p class="meta">13 min</p></div>
-</a>
-<a class="au" data-aula="11" href="curso.html#aula-11">
-<img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-11.webp" width="96"/>
-<div><span class="n">Aula 11</span><h3>Uma nota melhor pode esconder uma tarefa pior</h3><p class="meta">13 min</p></div>
-</a>
-<a class="au" data-aula="12" href="curso.html#aula-12">
-<img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-12.webp" width="96"/>
-<div><span class="n">Aula 12</span><h3>Dados gerados precisam de origem, diversidade e conferência</h3><p class="meta">13 min</p></div>
-</a>
-</div>
-</details>
-<details class="mod-lp" id="modulo-5">
-<summary><h3 class="mod-t">Módulo 5 · Aplicações: usar no trabalho</h3><div class="mod-r">Atendimento, educação e síntese de documentos com referências.</div><div class="mod-m">3 aulas · 37 min</div></summary>
-<div class="aulas">
-<a class="au" data-aula="13" href="curso.html#aula-13">
-<img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-13.webp" width="96"/>
-<div><span class="n">Aula 13</span><h3>Atendimento: melhorar sem inventar uma política</h3><p class="meta">12 min</p></div>
-</a>
-<a class="au" data-aula="14" href="curso.html#aula-14">
-<img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-14.webp" width="96"/>
-<div><span class="n">Aula 14</span><h3>Educação: produzir questões que o texto sustenta</h3><p class="meta">13 min</p></div>
-</a>
-<a class="au" data-aula="15" href="curso.html#aula-15">
-<img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-15.webp" width="96"/>
-<div><span class="n">Aula 15</span><h3>Documentos: transformar notas em ações sem preencher lacunas</h3><p class="meta">12 min</p></div>
-</a>
-</div>
-</details>
-<details class="mod-lp" id="modulo-6">
-<summary><h3 class="mod-t">Módulo 6 · Projeto final: decidir com evidências</h3><div class="mod-r">Escolher implementação, planejar um piloto e relatar seus limites.</div><div class="mod-m">3 aulas · 39 min</div></summary>
-<div class="aulas">
-<a class="au" data-aula="16" href="curso.html#aula-16">
-<img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-16.webp" width="96"/>
-<div><span class="n">Aula 16</span><h3>Escolha entre um ensaio manual e uma automação</h3><p class="meta">13 min</p></div>
-</a>
-<a class="au" data-aula="17" href="curso.html#aula-17">
-<img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-17.webp" width="96"/>
-<div><span class="n">Aula 17</span><h3>Planeje um piloto com orçamento e condições de parada</h3><p class="meta">13 min</p></div>
-</a>
-<a class="au" data-aula="18" href="curso.html#aula-18">
-<img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-18.webp" width="96"/>
-<div><span class="n">Aula 18</span><h3>Projeto final: compare, decida e explique o limite</h3><p class="meta">13 min</p></div>
-</a>
-</div>
-</details>
-</div>
-<script>(function(){function abre(){var d=location.hash&&document.getElementById(location.hash.slice(1));if(d&&d.tagName==="DETAILS"){d.open=true;d.scrollIntoView();}}abre();addEventListener("hashchange",abre);})();</script>
-<!--/AULAS-->
-</div>
-<p><a class="big" href="curso.html#trilha">abrir a trilha →</a></p>
-</section>
-<section class="l-sec"><h2>Pesquisa com fonte e contexto</h2><p>AlphaEvolve, Darwin Gödel Machine, AI Scientist, DSec e estudos de avaliação. Fontes originais junto de cada aula, consultadas em 25/09/2026.</p><p>Marina e Ícaro são personagens fictícios. As telas ilustram comparações; não apresentam resultados medidos de ferramentas.</p><p>As práticas ensinam melhoria supervisionada. Não prometem criar uma IA autônoma nem treinar um novo modelo.</p><p><a href="docs/pesquisa.md">Ler a pesquisa e as decisões editoriais</a> · <a download="" href="materiais/ficha-experimento.txt">Baixar ficha de experimento</a> · <a download="" href="materiais/casos-atendimento.csv">Baixar casos de treino</a> · <a download="" href="materiais/conhecimento-aprovado.txt">Baixar ficha de conhecimento aprovado</a></p></section></main>
-<footer class="pe">RSI v6.2 · ARCKHÉ AI
-  <!-- ARCKHÉ-backlink:v1 --><p><a href="https://linnoff88-dev.github.io/arckhe-ai/">Ficha completa deste curso no ARCKHÉ AI</a></p>
-<p style="margin:.5rem 0 0"><a href="https://linnoff88-dev.github.io/arckhe-ai/">Guia: como aprender inteligência artificial</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">Todos os cursos</a></p>
-<!-- /ARCKHÉ-backlink:v1 -->
-</footer>
-</body>
-</html>
+<!DOCTYPE html><!-- LANDING formato-curso v6 — usa assets/aula.css (mesmos tokens, tema papel).
+A lista de aulas entre os marcadores AULAS é preenchida pelo montar-curso.py. Troque os [ ]. --><html data-theme="papel" lang="pt-BR"><head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>RSI v6.2 — Entenda e aplique ciclos de melhoria em IA · ARCKHÉ AI</title><meta content="Entenda RSI, leia casos reais e monte um ciclo supervisionado de melhoria com avaliação e limites. Curso aberto e gratuito." name="description"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&amp;family=Inter:wght@400;500;600;700&amp;family=Atkinson+Hyperlegible&amp;display=swap" rel="stylesheet"/><link href="assets/aula.css" rel="stylesheet"/><style>
+.l-hero{padding:32px 0 8px}
+.l-hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(38px,7vw,64px);line-height:1.04;letter-spacing:-.02em;margin:0 0 16px;max-width:16ch}
+.l-hero h1 em{font-style:italic;color:var(--accent)}
+.l-hero .lead{font-size:clamp(18px,2.3vw,22px);color:var(--ink-soft);max-width:36rem;margin:0 0 22px}
+.l-sub{color:var(--muted);font-size:15px;margin:12px 0 0}
+.l-sec{padding:28px 0}
+.l-sec h2{font-family:var(--serif);font-weight:500;font-size:clamp(26px,4vw,34px);margin:0 0 14px}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.res div{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px;font-size:17px}
+.res b{display:block;margin-bottom:4px}
+.pq{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pq div{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.pq h3{font-size:16px;margin:0 0 8px;color:var(--accent)} .pq .nao h3{color:var(--muted)}
+.pq ul{margin:0;padding-left:20px;font-size:16px}
+@media(max-width:640px){.pq{grid-template-columns:1fr}}
+</style><link href="https://linnoff88-dev.github.io/arckhe-curso-rsi/" rel="canonical"/><meta content="https://linnoff88-dev.github.io/arckhe-curso-rsi/ property="og:image"/><link data-nome="Português" href="landing.html" hreflang="pt-BR" rel="alternate"/><link data-nome="English" href="en/landing.html" hreflang="en" rel="alternate"/><link data-nome="Español" href="es/landing.html" hreflang="es" rel="alternate"/><meta name="viewport" content="width=device-width, initial-scale=1"></head><body><div class="rc-panel" role="region" aria-label="Ajustes de leitura" translate="no"><div class="rc-group" role="group" aria-label="Tema"><button type="button" class="rc-btn" data-arckhe-set-theme="papel">Papel</button><button type="button" class="rc-btn" data-arckhe-set-theme="sepia">Sepia</button><button type="button" class="rc-btn" data-arckhe-set-theme="escuro">Escuro</button></div> <div class="rc-group" role="group" aria-label="Fonte"><button type="button" class="rc-btn" data-arckhe-set-font="serif">Serif</button><button type="button" class="rc-btn" data-arckhe-set-font="sans">Sans</button><button type="button" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade máxima">Aa↹</button></div> <div class="rc-group" role="group" aria-label="Tamanho do texto"><button type="button" class="rc-btn" data-arckhe-set-fontscale="100">A</button><button type="button" class="rc-btn" data-arckhe-set-fontscale="112">A+</button><button type="button" class="rc-btn" data-arckhe-set-fontscale="125">A++</button></div> <div class="rc-group" role="group" aria-label="Largura da linha"><button type="button" class="rc-btn" data-arckhe-set-linewidth="62">Estreito</button><button type="button" class="rc-btn" data-arckhe-set-linewidth="66">Medio</button><button type="button" class="rc-btn" data-arckhe-set-linewidth="70">Largo</button></div></div><header class="bar"><div class="bar-inner"><span class="brand"><a class="mark" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">Arckhé</a><span class="course">RSI v6.2</span></span><a class="btn landing-cta" href="curso.html#trilha">entrar no curso</a><nav aria-label="Idioma" class="langs"><a aria-current="true" href="landing.html">PT</a><a href="en/landing.html">EN</a><a href="es/landing.html">ES</a></nav></div></header><main class="wrap"><section class="l-hero"><p class="kicker">Autoaperfeiçoamento recursivo · RSI v6.2</p><h1>Entenda a IA que <em>ajuda a melhorar a IA.</em></h1><p class="lead">Dos conceitos ao seu primeiro ciclo supervisionado. Compare evidências, reconheça limites e teste melhorias em atendimento, educação e documentos.</p><a class="big" href="curso.html#trilha">começar agora →</a><p class="l-sub">18 aulas · 6 módulos · cerca de 232 minutos · gratuito · celular e computador</p><figure class="cena" style="margin-top:24px"><img alt="Gestora e educador comparam documentos e resultados de uma experiência de melhoria numa mesa de trabalho." height="720" src="assets/img/trilha.webp" width="1280"/></figure></section><section class="l-sec"><h2>O que você sai fazendo</h2><div class="res"><div><b>Entender o mecanismo</b>Distinguir revisão de respostas, melhoria do sistema e recursão.</div><div><b>Julgar as evidências</b>Examinar casos reais e organizar uma comparação verificável.</div><div><b>Fazer um piloto</b>Registrar critérios, resultados, custos e decisão.</div></div></section><section class="l-sec"><h2>Para quem é</h2><div class="pq"><div class="sim"><h3>É para você se</h3><ul><li>Você atua em gestão ou educação e quer avaliar e melhorar rotinas com IA.</li><li>Tem pouco tempo e nenhuma base técnica.</li><li>Prefere aprender fazendo.</li></ul></div><div class="nao"><h3>Não é para você se</h3><ul><li>Já domina o assunto e busca algo técnico.</li><li>Quer videoaula tradicional.</li></ul></div></div></section><section class="l-sec"><h2>Seis módulos, uma prática por aula</h2><div><!--AULAS--><div class="mods-lp" id="modulos"><details class="mod-lp" id="modulo-1"><summary><h3 class="mod-t">Módulo 1 · Fundamentos: reconhecer o que mudou</h3><div class="mod-r">Distinguir RSI, revisão de respostas e alegações sem evidência.</div><div class="mod-m">3 aulas · 39 min</div></summary><div class="aulas"><a class="au" data-aula="1" href="curso.html#aula-1"><img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-1.webp" width="96"/><div><span class="n">Aula 1</span><h3>RSI: quando melhorar também melhora o próximo ciclo</h3><p class="meta">13 min</p></div></a><a class="au" data-aula="2" href="curso.html#aula-2"><img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-2.webp" width="96"/><div><span class="n">Aula 2</span><h3>Resposta, memória e treinamento mudam coisas diferentes</h3><p class="meta">13 min</p></div></a><a class="au" data-aula="3" href="curso.html#aula-3"><img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-3.webp" width="96"/><div><span class="n">Aula 3</span><h3>Leia uma notícia sem transformar previsão em fato</h3><p class="meta">13 min</p></div></a></div></details><details class="mod-lp" id="modulo-2"><summary><h3 class="mod-t">Módulo 2 · Funcionamento: desenhar um ciclo</h3><div class="mod-r">Objetivos, papéis, avaliação, memória e adoção de melhorias.</div><div class="mod-m">3 aulas · 39 min</div></summary><div class="aulas"><a class="au" data-aula="4" href="curso.html#aula-4"><img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-4.webp" width="96"/><div><span class="n">Aula 4</span><h3>Desenhe o ciclo antes de automatizar</h3><p class="meta">13 min</p></div></a><a class="au" data-aula="5" href="curso.html#aula-5"><img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-5.webp" width="96"/><div><span class="n">Aula 5</span><h3>Separe quem propõe, quem mede e quem aprova</h3><p class="meta">13 min</p></div></a><a class="au" data-aula="6" href="curso.html#aula-6"><img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-6.webp" width="96"/><div><span class="n">Aula 6</span><h3>Transforme a aprovação em conhecimento reutilizável</h3><p class="meta">13 min</p></div></a></div></details><details class="mod-lp" id="modulo-3"><summary><h3 class="mod-t">Módulo 3 · Pesquisa: ler os casos reais</h3><div class="mod-r">AlphaEvolve, DGM e as peças da pesquisa automatizada.</div><div class="mod-m">3 aulas · 39 min</div></summary><div class="aulas"><a class="au" data-aula="7" href="curso.html#aula-7"><img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-7.webp" width="96"/><div><span class="n">Aula 7</span><h3>AlphaEvolve: um ganho numa peça tem um alcance definido</h3><p class="meta">13 min</p></div></a><a class="au" data-aula="8" href="curso.html#aula-8"><img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-8.webp" width="96"/><div><span class="n">Aula 8</span><h3>Darwin Gödel Machine: comparar uma família de agentes</h3><p class="meta">13 min</p></div></a><a class="au" data-aula="9" href="curso.html#aula-9"><img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-9.webp" width="96"/><div><span class="n">Aula 9</span><h3>Pesquisa automatizada depende de infraestrutura e julgamento</h3><p class="meta">13 min</p></div></a></div></details><details class="mod-lp" id="modulo-4"><summary><h3 class="mod-t">Módulo 4 · Avaliação: conferir antes de confiar</h3><div class="mod-r">Casos reservados, manipulação de medidas e dados gerados.</div><div class="mod-m">3 aulas · 39 min</div></summary><div class="aulas"><a class="au" data-aula="10" href="curso.html#aula-10"><img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-10.webp" width="96"/><div><span class="n">Aula 10</span><h3>Prepare uma avaliação que a candidata ainda não viu</h3><p class="meta">13 min</p></div></a><a class="au" data-aula="11" href="curso.html#aula-11"><img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-11.webp" width="96"/><div><span class="n">Aula 11</span><h3>Uma nota melhor pode esconder uma tarefa pior</h3><p class="meta">13 min</p></div></a><a class="au" data-aula="12" href="curso.html#aula-12"><img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-12.webp" width="96"/><div><span class="n">Aula 12</span><h3>Dados gerados precisam de origem, diversidade e conferência</h3><p class="meta">13 min</p></div></a></div></details><details class="mod-lp" id="modulo-5"><summary><h3 class="mod-t">Módulo 5 · Aplicações: usar no trabalho</h3><div class="mod-r">Atendimento, educação e síntese de documentos com referências.</div><div class="mod-m">3 aulas · 37 min</div></summary><div class="aulas"><a class="au" data-aula="13" href="curso.html#aula-13"><img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-13.webp" width="96"/><div><span class="n">Aula 13</span><h3>Atendimento: melhorar sem inventar uma política</h3><p class="meta">12 min</p></div></a><a class="au" data-aula="14" href="curso.html#aula-14"><img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-14.webp" width="96"/><div><span class="n">Aula 14</span><h3>Educação: produzir questões que o texto sustenta</h3><p class="meta">13 min</p></div></a><a class="au" data-aula="15" href="curso.html#aula-15"><img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-15.webp" width="96"/><div><span class="n">Aula 15</span><h3>Documentos: transformar notas em ações sem preencher lacunas</h3><p class="meta">12 min</p></div></a></div></details><details class="mod-lp" id="modulo-6"><summary><h3 class="mod-t">Módulo 6 · Projeto final: decidir com evidências</h3><div class="mod-r">Escolher implementação, planejar um piloto e relatar seus limites.</div><div class="mod-m">3 aulas · 39 min</div></summary><div class="aulas"><a class="au" data-aula="16" href="curso.html#aula-16"><img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-16.webp" width="96"/><div><span class="n">Aula 16</span><h3>Escolha entre um ensaio manual e uma automação</h3><p class="meta">13 min</p></div></a><a class="au" data-aula="17" href="curso.html#aula-17"><img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-17.webp" width="96"/><div><span class="n">Aula 17</span><h3>Planeje um piloto com orçamento e condições de parada</h3><p class="meta">13 min</p></div></a><a class="au" data-aula="18" href="curso.html#aula-18"><img alt="" class="thumb" height="72" loading="lazy" src="assets/img/aula-18.webp" width="96"/><div><span class="n">Aula 18</span><h3>Projeto final: compare, decida e explique o limite</h3><p class="meta">13 min</p></div></a></div></details></div><script>(function(){function abre(){var d=location.hash&&document.getElementById(location.hash.slice(1));if(d&&d.tagName==="DETAILS"){d.open=true;d.scrollIntoView();}}abre();addEventListener("hashchange",abre);})();</script><!--/AULAS--></div><p><a class="big" href="curso.html#trilha">abrir a trilha →</a></p></section><section class="l-sec"><h2>Pesquisa com fonte e contexto</h2><p>AlphaEvolve, Darwin Gödel Machine, AI Scientist, DSec e estudos de avaliação. Fontes originais junto de cada aula, consultadas em 25/09/2026.</p><p>Marina e Ícaro são personagens fictícios. As telas ilustram comparações; não apresentam resultados medidos de ferramentas.</p><p>As práticas ensinam melhoria supervisionada. Não prometem criar uma IA autônoma nem treinar um novo modelo.</p><p><a href="docs/pesquisa.md">Ler a pesquisa e as decisões editoriais</a> · <a download="" href="materiais/ficha-experimento.txt">Baixar ficha de experimento</a> · <a download="" href="materiais/casos-atendimento.csv">Baixar casos de treino</a> · <a download="" href="materiais/conhecimento-aprovado.txt">Baixar ficha de conhecimento aprovado</a></p></section></main><footer class="pe">RSI v6.2 · Arckhé
+<!-- ARCKHÉ-backlink:v1 --><p><a href="https://linnoff88-dev.github.io/arckhe-ai/">Ficha completa deste curso no Arckhé</a></p><p style="margin:.5rem 0 0"><a href="https://linnoff88-dev.github.io/arckhe-ai/">Guia: como aprender inteligência artificial</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">Todos os cursos</a></p><!-- /ARCKHÉ-backlink:v1 --></footer><script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body></html>
