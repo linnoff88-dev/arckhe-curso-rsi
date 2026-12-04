@@ -44,7 +44,7 @@ As aulas 4–6 aplicam LOOP-R: promoção, memória aprovada e reutilização se
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-rsi/cursos/289-rsi-v6-2-entenda-e-aplique-ciclos-de-melhoria-em-ia/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-rsi/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-rsi/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-rsi/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-rsi/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-rsi/)
 <!-- /arckhe-backlink:v1 -->
