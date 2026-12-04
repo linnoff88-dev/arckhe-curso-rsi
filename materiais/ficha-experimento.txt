@@ -1,25 +1,25 @@
 RSI v6.2 — Ficha de experimento supervisionado
-Dados fictícios ou materiais autorizados. Nêo envie informações pessoais.
+Dados fictícios ou materiais autorizados. Não envie informações pessoais.
 
 Objetivo observável:
 Tarefa e referência:
-Instruçêo anterior:
+Instrução anterior:
 Hipótese da melhoria:
-Única alteraçêo:
-Ferramenta/versêo/data, se conhecida:
+Única alteração:
+Ferramenta/versão/data, se conhecida:
 Casos de desenvolvimento:
 Casos reservados preparados antes:
 Critérios obrigatórios:
 Critérios de preferência:
 Teto de tempo, gasto e tentativas:
-Resultado de cada versêo por caso:
+Resultado de cada versão por caso:
 Falhas e incertezas:
-Custo e tempo observados (ou nêo medidos):
-Decisêo: aprovar para uso limitado / rejeitar / investigar mais
-Responsável pela decisêo:
-Versêo que continua vigente:
+Custo e tempo observados (ou não medidos):
+Decisão: aprovar para uso limitado / rejeitar / investigar mais
+Responsável pela decisão:
+Versão que continua vigente:
 Como reverter:
-Data/condiçêo da próxima revisêo:
-O que o ensaio NêO demonstrou:
-Conhecimento aprovado e escopo de reutilizaçêo:
-Validade e condições de revogaçêo:
+Data/condição da próxima revisão:
+O que o ensaio NÃO demonstrou:
+Conhecimento aprovado e escopo de reutilização:
+Validade e condições de revogação:

@@ -1,17 +1,17 @@
-# Revisêo simulada EN — aulas 1–6
+# Revisão simulada EN — aulas 1–6
 
-Persona: gestora de 34 anos, iniciante em IA, usa celular no intervalo de 15 minutos. Revisêo simulada por agente; nêo é teste humano real. Texto EN comparado com PT e cache `i18n/en.json`; capturas móveis `/tmp/rsi-en-lesson-1.png` e `/tmp/rsi-en-lesson-4.png` inspecionadas. Data: 2026-09-25.
+Persona: gestora de 34 anos, iniciante em IA, usa celular no intervalo de 15 minutos. Revisão simulada por agente; não é teste humano real. Texto EN comparado com PT e cache `i18n/en.json`; capturas móveis `/tmp/rsi-en-lesson-1.png` e `/tmp/rsi-en-lesson-4.png` inspecionadas. Data: 2026-09-25.
 
-## Resultado da primeira rodada (superado pela reavaliaçêo final abaixo)
+## Resultado da primeira rodada (superado pela reavaliação final abaixo)
 
-A primeira versêo foi reprovada até corrigir os erros abaixo. O layout móvel se mantém legível, com hierarquia e controles identificáveis. A prática é fornecida integralmente em todas as seis aulas; o problema é fidelidade da traduçêo, nêo falta de material. Nêo se deve registrar aprovaçêo >=9 antes de regenerar e conferir as correções.
+A primeira versão foi reprovada até corrigir os erros abaixo. O layout móvel se mantém legível, com hierarquia e controles identificáveis. A prática é fornecida integralmente em todas as seis aulas; o problema é fidelidade da tradução, não falta de material. Não se deve registrar aprovação >=9 antes de regenerar e conferir as correções.
 
 ## Aula 1 — nota 8/10
 
-- Step 1: em cinco segundos, a ficha deixa claro “texto revisado versus processo revisado”. Nêo travaria; nêo pularia.
-- Step 2: os rótulos “Unclear request / Verifiable request” comunicam pedido verificável. Travaria na açêo: PT manda **contar** perguntas; EN manda **fazer** perguntas. Isso retira a medida de qualidade. Pularia apenas a legenda repetida de ilustraçêo.
-- Step 3: os rótulos “Control question / Evidence needed” comunicam conferir o que mudou. “A version you praise” atribui o elogio ao leitor, perdendo a ideia central de autoelogio da versêo. Nêo pularia a explicaçêo.
-- Prática: autossuficiente, três situações e gabarito. Promessa alcançável após correções. Mudança que mais aumenta a nota: preservar a operaçêo **count** do critério de comparaçêo.
+- Step 1: em cinco segundos, a ficha deixa claro “texto revisado versus processo revisado”. Não travaria; não pularia.
+- Step 2: os rótulos “Unclear request / Verifiable request” comunicam pedido verificável. Travaria na ação: PT manda **contar** perguntas; EN manda **fazer** perguntas. Isso retira a medida de qualidade. Pularia apenas a legenda repetida de ilustração.
+- Step 3: os rótulos “Control question / Evidence needed” comunicam conferir o que mudou. “A version you praise” atribui o elogio ao leitor, perdendo a ideia central de autoelogio da versão. Não pularia a explicação.
+- Prática: autossuficiente, três situações e gabarito. Promessa alcançável após correções. Mudança que mais aumenta a nota: preservar a operação **count** do critério de comparação.
 
 Correções exatas:
 
@@ -22,10 +22,10 @@ Correções exatas:
 
 ## Aula 2 — nota 8.8/10
 
-- Step 1: figura “No reference / With reference” comunica que a resposta depende do texto fornecido. “your parameters” parece falar de parâmetros do aluno. Nêo pularia.
-- Step 2: “Incomplete record / Useful record” comunica informaçêo datada e verificável. Sem travamento; pularia a legenda repetida.
-- Step 3: ficha “Small change / Deep change” distingue instruçêo de treinamento. A explicaçêo nêo exige conhecimento técnico extra, mas troca Ícaro por “you” no meio do exemplo.
-- Prática: plenamente autossuficiente, três casos e gabarito. Promessa cumprida após ajuste de sujeitos. Maior correçêo: explicitar parâmetros **do modelo**.
+- Step 1: figura “No reference / With reference” comunica que a resposta depende do texto fornecido. “your parameters” parece falar de parâmetros do aluno. Não pularia.
+- Step 2: “Incomplete record / Useful record” comunica informação datada e verificável. Sem travamento; pularia a legenda repetida.
+- Step 3: ficha “Small change / Deep change” distingue instrução de treinamento. A explicação não exige conhecimento técnico extra, mas troca Ícaro por “you” no meio do exemplo.
+- Prática: plenamente autossuficiente, três casos e gabarito. Promessa cumprida após ajuste de sujeitos. Maior correção: explicitar parâmetros **do modelo**.
 
 Correções exatas:
 
@@ -35,10 +35,10 @@ Correções exatas:
 
 ## Aula 3 — nota 8/10
 
-- Step 1: cartões “Broad statement / Concrete question” orientam procurar quais etapas foram automatizadas. A definiçêo de evidence usa “Registration” e “your measurement”; isso distrai sobre quem mediu. Nêo pularia.
-- Step 2: a ficha contrapõe quantidade e qualidade de exercícios corretamente. “your students” muda os alunos de Ícaro para os meus; pequena perda de clareza. Nêo pularia.
-- Step 3: “Observed / Open” comunica resultado conhecido e alcance ainda desconhecido. “guaranteed calendar” é literal demais; penso em agenda em vez de previsêo. Pularia o complementar no intervalo.
-- Prática: caso completo e executável sem pesquisa externa. Gabarito ainda contém `Teste da Escola Aurora`, diferindo do título em inglês da prática. A promessa deve ser uma afirmaçêo, nêo pergunta. Maior mudança: uniformizar título e definiçêo de evidência.
+- Step 1: cartões “Broad statement / Concrete question” orientam procurar quais etapas foram automatizadas. A definição de evidence usa “Registration” e “your measurement”; isso distrai sobre quem mediu. Não pularia.
+- Step 2: a ficha contrapõe quantidade e qualidade de exercícios corretamente. “your students” muda os alunos de Ícaro para os meus; pequena perda de clareza. Não pularia.
+- Step 3: “Observed / Open” comunica resultado conhecido e alcance ainda desconhecido. “guaranteed calendar” é literal demais; penso em agenda em vez de previsão. Pularia o complementar no intervalo.
+- Prática: caso completo e executável sem pesquisa externa. Gabarito ainda contém `Teste da Escola Aurora`, diferindo do título em inglês da prática. A promessa deve ser uma afirmação, não pergunta. Maior mudança: uniformizar título e definição de evidência.
 
 Correções exatas:
 
@@ -53,10 +53,10 @@ Correções exatas:
 
 ## Aula 4 — nota 7/10
 
-- Step 1: ficha “No reference / With reference” mostra comparar com uma base. A figura é clara; sem travamento. Nêo pularia.
-- Step 2: “Mixed changes / Isolated change” mostra mudar uma variável. Falta sujeito em “Keeps the text”, mas entendo pelo contexto. Nêo pularia.
-- Step 3: “Essay / Validation” faz parecer uma redaçêo escolar. O falso cognato reaparece na explicaçêo e quiz. É bloqueante para entender ensaio versus validaçêo. A orientaçêo parece dizer que Marina inventou o prazo, em vez da candidata.
-- Prática: oito etapas prontas para preencher, caso fechado, condiçêo de parada e responsável. Gabarito perde o sujeito A e a afirmaçêo de falha nos dois critérios. Maior mudança: substituir **essay** por **trial** e recuperar a medida do gabarito. Promessa prejudicada até isso ser corrigido.
+- Step 1: ficha “No reference / With reference” mostra comparar com uma base. A figura é clara; sem travamento. Não pularia.
+- Step 2: “Mixed changes / Isolated change” mostra mudar uma variável. Falta sujeito em “Keeps the text”, mas entendo pelo contexto. Não pularia.
+- Step 3: “Essay / Validation” faz parecer uma redação escolar. O falso cognato reaparece na explicação e quiz. É bloqueante para entender ensaio versus validação. A orientação parece dizer que Marina inventou o prazo, em vez da candidata.
+- Prática: oito etapas prontas para preencher, caso fechado, condição de parada e responsável. Gabarito perde o sujeito A e a afirmação de falha nos dois critérios. Maior mudança: substituir **essay** por **trial** e recuperar a medida do gabarito. Promessa prejudicada até isso ser corrigido.
 
 Correções exatas:
 
@@ -70,10 +70,10 @@ Correções exatas:
 
 ## Aula 5 — nota 7/10
 
-- Step 1: “Proposal / Evaluation” comunica criar e conferir. Entradas e saídas suficientes; sem travamento. Nêo pularia.
-- Step 2: “Fragile check / Useful check” distingue concordância de evidência. “hiding them in a note” perde a ideia de esconder divergência numa **nota numérica**. Nêo pularia.
-- Step 3: ficha de permissões comunica limites, mas `Change notes` contradiz `change grades` do texto. Prática manda “Separate the authorization proposal”, em vez de separar proposta **da** autorizaçêo. Isto compromete a competência prometida.
-- Prática: possui casos, três papéis e campos necessários. Pode ser feita sem software, mas exige corrigir a instruçêo ambígua. Maior mudança: separar explicitamente proposta de aprovaçêo.
+- Step 1: “Proposal / Evaluation” comunica criar e conferir. Entradas e saídas suficientes; sem travamento. Não pularia.
+- Step 2: “Fragile check / Useful check” distingue concordância de evidência. “hiding them in a note” perde a ideia de esconder divergência numa **nota numérica**. Não pularia.
+- Step 3: ficha de permissões comunica limites, mas `Change notes` contradiz `change grades` do texto. Prática manda “Separate the authorization proposal”, em vez de separar proposta **da** autorização. Isto compromete a competência prometida.
+- Prática: possui casos, três papéis e campos necessários. Pode ser feita sem software, mas exige corrigir a instrução ambígua. Maior mudança: separar explicitamente proposta de aprovação.
 
 Correções exatas:
 
@@ -86,14 +86,14 @@ Correções exatas:
 
 ## Aula 6 — nota 8/10
 
-- Step 1: cartões “Vague record / Useful record” mostram registrar a mudança, casos e resultado. “experience” alterna com “experiment”, podendo parecer relato pessoal. Nêo pularia.
-- Step 2: ficha “Symptom / Proposed correction” mostra o erro e a menor correçêo. Sem travamento; pularia somente a legenda repetida.
-- Step 3: “Current use / Attempts file” separa o que está aprovado do histórico. “to comply” perde o contexto de atender clientes. Nêo pularia.
-- Prática: respostas A e B, referência, critérios e campos presentes. O gabarito “The failure is because it states an uninformed opening” é obscuro e omite que **A** falhou. Maior mudança: deixar explícito qual resposta falhou e por quê. Promessa alcançável após correçêo.
+- Step 1: cartões “Vague record / Useful record” mostram registrar a mudança, casos e resultado. “experience” alterna com “experiment”, podendo parecer relato pessoal. Não pularia.
+- Step 2: ficha “Symptom / Proposed correction” mostra o erro e a menor correção. Sem travamento; pularia somente a legenda repetida.
+- Step 3: “Current use / Attempts file” separa o que está aprovado do histórico. “to comply” perde o contexto de atender clientes. Não pularia.
+- Prática: respostas A e B, referência, critérios e campos presentes. O gabarito “The failure is because it states an uninformed opening” é obscuro e omite que **A** falhou. Maior mudança: deixar explícito qual resposta falhou e por quê. Promessa alcançável após correção.
 
 Correções exatas:
 
-1. `Save experiences, including the ones that failed` → `Save experiments, including the ones that failed` (atualizar também a antecipaçêo na aula 5).
+1. `Save experiences, including the ones that failed` → `Save experiments, including the ones that failed` (atualizar também a antecipação na aula 5).
 2. `Marina keeps “current guidance” and “attempts.” The team checks only the first one to comply.` → `Marina keeps “current guidance” and “attempts.” The team consults only the first when serving customers.`
 3. `The failure is because it states an uninformed opening.` → `A fails because it claims the store is open without supporting information.`
 4. `Review after reserved cases.` → `Review after testing the held-out cases.`
@@ -101,33 +101,33 @@ Correções exatas:
 
 ## Consistência transversal
 
-- Usar `held-out cases` para `casos reservados`; `reserved cases` soa traduçêo literal, embora a definiçêo no curso permita entender.
-- Usar `trial` para `ensaio`, nunca `essay`; `experiment` para experiência controlada; `guidance` ou `instruction` para orientaçêo, nunca `orientation` neste contexto.
+- Usar `held-out cases` para `casos reservados`; `reserved cases` soa tradução literal, embora a definição no curso permita entender.
+- Usar `trial` para `ensaio`, nunca `essay`; `experiment` para experiência controlada; `guidance` ou `instruction` para orientação, nunca `orientation` neste contexto.
 - `Educational record to compare; it’s not execution of a tool.` é compreensível, mas naturalizar como `Illustrative comparison; this is not a live tool run.` melhora as figuras repetidas.
-- `Escola Aurora`, `Ícaro` e `Marina` podem permanecer como nomes próprios; `Teste da` no gabarito nêo é nome próprio e precisa traduçêo.
-- Capturas examinadas nêo mostram recorte horizontal ou sobreposiçêo. Nêo inferir tamanho de fonte pela miniatura da captura longa; sua funçêo aqui é verificar composiçêo e apresentaçêo dos passos.
+- `Escola Aurora`, `Ícaro` e `Marina` podem permanecer como nomes próprios; `Teste da` no gabarito não é nome próprio e precisa tradução.
+- Capturas examinadas não mostram recorte horizontal ou sobreposição. Não inferir tamanho de fonte pela miniatura da captura longa; sua função aqui é verificar composição e apresentação dos passos.
 
 
-## Reavaliaçêo final após correções — 2026-09-25
+## Reavaliação final após correções — 2026-09-25
 
-Relidos os 18 steps, seis práticas, promessas e gabaritos de `en/curso.html` regenerado. Cache conferido contra as 30 correções sugeridas; variantes `test` e `held-out` adotadas pelo responsável sêo adequadas. Captura móvel da aula 4 regenerada inspecionada: a figura agora diz “Test / Validation” e preserva a composiçêo sem sobreposições.
+Relidos os 18 steps, seis práticas, promessas e gabaritos de `en/curso.html` regenerado. Cache conferido contra as 30 correções sugeridas; variantes `test` e `held-out` adotadas pelo responsável são adequadas. Captura móvel da aula 4 regenerada inspecionada: a figura agora diz “Test / Validation” e preserva a composição sem sobreposições.
 
-| Aula | Nota final simulada | Evidência da correçêo / capacidade de uso |
+| Aula | Nota final simulada | Evidência da correção / capacidade de uso |
 | --- | --- | --- |
-| 1 | 9.3/10 | Figura manda **Count the questions**; autoelogio da versêo recuperado. Os três steps permitem classificar A/B/C sem ajuda. |
+| 1 | 9.3/10 | Figura manda **Count the questions**; autoelogio da versão recuperado. Os três steps permitem classificar A/B/C sem ajuda. |
 | 2 | 9.4/10 | Parâmetros atribuídos ao modelo; exemplo de Ícaro conserva o sujeito. Os três casos distinguem contexto, memória e treinamento. |
-| 3 | 9.3/10 | Evidência definida como registro; título da prática coincide com gabarito; promessa afirmativa e distinçêo previsêo/resultado preservadas. |
+| 3 | 9.3/10 | Evidência definida como registro; título da prática coincide com gabarito; promessa afirmativa e distinção previsão/resultado preservadas. |
 | 4 | 9.2/10 | `Essay` removido dos steps, figura e quiz; gabarito registra **A fails both criteria**. Consigo preencher as oito etapas com o caso fornecido. |
-| 5 | 9.4/10 | `score`, `grades`, contato com famílias e separaçêo proposta/autorizaçêo corrigidos. A ficha permite distribuir os três papéis e limites. |
-| 6 | 9.2/10 | Experimentos nomeados corretamente, atendimento aos clientes recuperado e falha da resposta A explícita. Consigo registrar e recuperar a versêo anterior. |
+| 5 | 9.4/10 | `score`, `grades`, contato com famílias e separação proposta/autorização corrigidos. A ficha permite distribuir os três papéis e limites. |
+| 6 | 9.2/10 | Experimentos nomeados corretamente, atendimento aos clientes recuperado e falha da resposta A explícita. Consigo registrar e recuperar a versão anterior. |
 
-**Aprovadas na revisêo simulada.** Todos os travamentos de sentido apontados na primeira rodada foram resolvidos. As práticas sêo autossuficientes; nêo preciso instalar ferramentas nem procurar um caso externo. Pularia apenas legendas repetidas e material complementar durante o intervalo de 15 minutos. As promessas sêo cumpridas dentro do escopo dos exemplos fictícios, sem afirmar demonstraçêo real de RSI.
+**Aprovadas na revisão simulada.** Todos os travamentos de sentido apontados na primeira rodada foram resolvidos. As práticas são autossuficientes; não preciso instalar ferramentas nem procurar um caso externo. Pularia apenas legendas repetidas e material complementar durante o intervalo de 15 minutos. As promessas são cumpridas dentro do escopo dos exemplos fictícios, sem afirmar demonstração real de RSI.
 
-Polimento residual, sem bloqueio de compreensêo:
+Polimento residual, sem bloqueio de compreensão:
 
-- Aula 4, prática: `Reserved case to check later` → `Held-out case to check later` (normalizaçêo escapou por ser singular e iniciar em maiúscula).
+- Aula 4, prática: `Reserved case to check later` → `Held-out case to check later` (normalização escapou por ser singular e iniciar em maiúscula).
 - Aula 6, apoio: `Copy the closed case from the practice into the notes.` → `Copy the complete case from the practice into your notes.`; gabarito: `Review after held-out cases.` → `Review after testing the held-out cases.`.
-- Aula 1 ainda alterna `recursiveness` e `recursion`; ambos sêo compreensíveis, preferir o segundo.
+- Aula 1 ainda alterna `recursiveness` e `recursion`; ambos são compreensíveis, preferir o segundo.
 - Glossário relido: definições relevantes às aulas 1–6 preservam sentido e links. Melhorar fluência geral de `Separate examples before the changes and used afterward to evaluate the candidate.` para `Examples set aside before making changes and used afterward to evaluate the candidate.`; em bottleneck, preferir `system’s overall performance` a `group’s overall performance`.
 
-Essas notas sêo avaliações qualitativas de um leitor simulado, nêo resultados de participantes humanos nem mediçêo de aprendizagem.
+Essas notas são avaliações qualitativas de um leitor simulado, não resultados de participantes humanos nem medição de aprendizagem.
