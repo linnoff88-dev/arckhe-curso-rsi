@@ -67,7 +67,7 @@ lp=lp.replace('18 aulas de ~15 minutos · sem instalar nada · funciona no celul
 lp=lp.replace('<h2>As aulas</h2>','<h2>Seis módulos, uma prática por aula</h2>')
 lp=lp.replace('<div class="aulas">\n<!--AULAS-->','<div>\n<!--AULAS-->')
 lp=lp.replace('começar pela aula 1 →','abrir a trilha →')
-lp=lp.replace('</head>','<link rel="canonical" href="https://inematds.github.io/curso-rsi/">\n<meta property="og:image" content="https://inematds.github.io/curso-rsi/capa/capa.png">\n</head>')
+lp=lp.replace('</head>','<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-curso-rsi/">\n<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-curso-rsi/capa/capa.png">\n</head>')
 lp=lp.replace('</main>','''<section class="l-sec"><h2>Pesquisa com fonte e contexto</h2><p>AlphaEvolve, Darwin Gödel Machine, AI Scientist, DSec e estudos de avaliação. Fontes originais junto de cada aula, consultadas em 25/09/2026.</p><p>Marina e Ícaro são personagens fictícios. As telas ilustram comparações; não apresentam resultados medidos de ferramentas.</p><p>As práticas ensinam melhoria supervisionada. Não prometem criar uma IA autônoma nem treinar um novo modelo.</p><p><a href="docs/pesquisa.md">Ler a pesquisa e as decisões editoriais</a> · <a href="materiais/ficha-experimento.txt" download>Baixar ficha de experimento</a> · <a href="materiais/casos-atendimento.csv" download>Baixar casos de treino</a> · <a href="materiais/conhecimento-aprovado.txt" download>Baixar ficha de conhecimento aprovado</a></p></section></main>''')
 if (B/'context/portal.json').exists():
  meta=json.loads((B/'context/portal.json').read_text())

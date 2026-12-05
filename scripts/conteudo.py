@@ -360,7 +360,7 @@ CALMAS={
 
 
 # Aplicação do LOOP-R e aprovação persistente — orientação do usuário, 25/09/2026.
-FONTES['loopguia']=('LOOP-R — guia do método ARCKHÉ AI', 'https://inematds.github.io/loop-r/guia/')
+FONTES['loopguia']=('LOOP-R — guia do método ARCKHÉ AI', 'https://linnoff88-dev.github.io/arckhe-loop-r/guia/')
 FONTES['loopcritica']=('LOOP-R — limites e viabilidade', 'https://github.com/inematds/loop-r/blob/main/docs/06-critica-e-viabilidade.md')
 AULAS[3]['definicao']='Adaptação didática do método LOOP-R: executar, medir, criticar, propor, testar, validar, promover e repetir.'
 AULAS[3]['steps'][2]=('Promover cria uma referência para os próximos usos',

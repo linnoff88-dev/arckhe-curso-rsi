@@ -112,7 +112,7 @@ Os percentuais didáticos, os personagens e as políticas de exemplo são fictí
 
 ## 9. LOOP-R e conhecimento aprovado — atualização de 25/09/2026
 
-A pedido do usuário, o curso passou a aplicar explicitamente o projeto [LOOP-R](https://inematds.github.io/loop-r/guia/). Foram consultados o README, a visão de produto, a crítica de viabilidade e as instruções do runner no repositório local. Não executamos seus agentes nem reproduzimos o exemplo de negócio.
+A pedido do usuário, o curso passou a aplicar explicitamente o projeto [LOOP-R](https://linnoff88-dev.github.io/arckhe-loop-r/guia/). Foram consultados o README, a visão de produto, a crítica de viabilidade e as instruções do runner no repositório local. Não executamos seus agentes nem reproduzimos o exemplo de negócio.
 
 A adoção de uma candidata é diferente de reutilizar uma versão já aprovada. No fluxo com revisão humana, avaliação favorável e decisão registrada permitem a promoção. A versão vigente passa a orientar usos futuros dentro da autorização. Repetir a mesma tarefa não exige repetir a mesma aprovação. Nova candidata, ampliação de escopo, mudança relevante de referência ou falha exigem tratamento próprio.
 
