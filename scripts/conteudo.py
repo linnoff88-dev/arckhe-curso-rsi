@@ -360,8 +360,8 @@ CALMAS={
 
 
 # Aplicação do LOOP-R e aprovação persistente — orientação do usuário, 25/09/2026.
-FONTES['loopguia']=('LOOP-R — guia do método ARCKHÉ AI', 'https://linnoff88-dev.github.io/arckhe-loop-r/guia/')
-FONTES['loopcritica']=('LOOP-R — limites e viabilidade', 'https://github.com/inematds/loop-r/blob/main/docs/06-critica-e-viabilidade.md')
+FONTES['loopguia']=('LOOP-R — guia do método ARCKHÉ AI', 'https://linnoff88-dev.github.io/arckhe-curso-rsi/guia/')
+FONTES['loopcritica']=('LOOP-R — limites e viabilidade', 'https://github.com/linnoff88-dev/loop-r/blob/main/docs/06-critica-e-viabilidade.md')
 AULAS[3]['definicao']='Adaptação didática do método LOOP-R: executar, medir, criticar, propor, testar, validar, promover e repetir.'
 AULAS[3]['steps'][2]=('Promover cria uma referência para os próximos usos',
 'Validar confere a candidata em casos reservados. Aprovar autoriza sua adoção dentro de limites escritos. Promover registra essa decisão e torna a versão vigente. Nos próximos usos equivalentes, o sistema aplica a regra aprovada sem perguntar novamente. Uma nova candidata ainda precisa de avaliação e decisão.',
